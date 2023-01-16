@@ -1,0 +1,13 @@
+# Configuring VyOS
+
+VyOS has very similar configuration to Cisco, just a slightly different way to do it.
+
+## Changing your hostname
+To change your hostname, simply enter `configure` to enter Configuration Mode.
+
+Next, we can start entering commands. To set the hostname, you would enter `set system host-name fw01-name`. 
+Once we do this, we actually have to save and push the newly edited configuration. You would do this by entering `commit`, and `save`.
+
+To get out of configuration mode, you type `exit`.
+
+This is a perfect example of how simple it is to set up VyOs. 
