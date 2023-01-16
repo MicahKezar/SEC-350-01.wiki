@@ -11,3 +11,11 @@ Once we do this, we actually have to save and push the newly edited configuratio
 To get out of configuration mode, you type `exit`.
 
 This is a perfect example of how simple it is to set up VyOs. 
+
+## Configuring interfaces
+
+Before we configure interfaces, first we should view the interfaces. You can do this with `show interfaces`.
+
+Now that we have our nice little list, we can now start making changes. 
+
+Enter configuration mode, and run `set interfaces ethernet ethX address IP/MASK`. You can make descriptions for each of these interfaces with `set interfaces ethX description ABCD`.
