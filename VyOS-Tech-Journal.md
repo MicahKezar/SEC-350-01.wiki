@@ -19,3 +19,13 @@ Before we configure interfaces, first we should view the interfaces. You can do 
 Now that we have our nice little list, we can now start making changes. 
 
 Enter configuration mode, and run `set interfaces ethernet ethX address IP/MASK`. You can make descriptions for each of these interfaces with `set interfaces ethX description ABCD`.
+
+Make sure to commit and save!
+
+## Defining the Gateway and DNS Server
+
+To define the Gateway and DNS, first make sure you're in configuration mode. Next, you can run the command `set protocols status route 0.0.0.0/0 next-hop 10.0.17.x` to set the Gateway. 
+
+You can define the DNS sever with `set system name-server 10.0.17.x`.
+
+Just like every other command, `commit` and `save`.
