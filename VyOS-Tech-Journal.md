@@ -29,3 +29,18 @@ To define the Gateway and DNS, first make sure you're in configuration mode. Nex
 You can define the DNS sever with `set system name-server 10.0.17.x`.
 
 Just like every other command, `commit` and `save`.
+
+## Configuring NAT and DNS Forwarding
+
+In class, we created a new NAT rule that would set the outbound interface, the source address, and the translation address. This was done with these commands:
+`
+configure
+set nat source rule 10 description "NAT FROM DMZ to WAN"
+set nat source rule 10 outbound-interface eth0
+set nat source rule 10 source address 172.16.50.0/29
+set nat source rule 10 translation address masquerade
+commit
+save
+`
+
+
