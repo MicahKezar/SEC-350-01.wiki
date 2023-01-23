@@ -1,5 +1,3 @@
-# Lab 2.1 Standardizing on Timezone
-
 ## Increasing Fidelity for Time on RW01
 
 First, we should check how the time normally is is before we make our change. The commands ```logger -t test whattimeisit``` and ```sudo cat /var/log/syslog | grep whattimeisit``` will do that. The time for my computer is set to EST, but we have no other information. 
