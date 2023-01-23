@@ -1,0 +1,1 @@
+# Lab 2.2 Syslog Organization on Log01
