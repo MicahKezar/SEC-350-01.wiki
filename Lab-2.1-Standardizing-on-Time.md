@@ -14,14 +14,21 @@ Once you save it and restart the rsyslog service, rerun the logger and cat comma
 
 ![image](https://user-images.githubusercontent.com/71364527/214088968-54583784-e6e7-4251-a248-eb7b6238154e.png)
 
-## Increasing Fidelity for Time on WEB01
+## Increasing Fidelity for Time on Web01 and Log01
 
-The process for changing the time on WEB01 is basically the same for RW01, except the format within /etc/rsyslog is very different. The line you have to comment out is:
+The process for changing the time on Web01 is basically the same for RW01, except the format within /etc/rsyslog is very different. The line you have to comment out is:
 
 ![image](https://user-images.githubusercontent.com/71364527/214091632-2fa7e78f-e8b0-477b-b530-a72d9ba20e1c.png)
 
 Once you restart the service and rerun your logger and cat commands, you should get the proper timestamp. 
 
 ![image](https://user-images.githubusercontent.com/71364527/214091916-8d8bb68f-1f26-4bf8-ae45-468508e810a2.png)
+
+
+## Configuring Log01
+
+Configuring Log01 is identical as Web01, except my Log01 was significantly more temperamental and kept getting stuck on any commands I'd enter. After a bunch of troubleshooting, the final screenshot looks like this
+
+![image](https://user-images.githubusercontent.com/71364527/214098005-c4d89931-0716-4c31-bf17-274bf0498e11.png)
 
 
