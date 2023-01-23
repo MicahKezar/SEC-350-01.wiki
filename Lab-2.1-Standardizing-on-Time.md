@@ -27,7 +27,7 @@ Once you restart the service and rerun your logger and cat commands, you should 
 
 ## Log01 Issues
 
-Configuring Log01 is identical as Web01, except my Log01 was significantly more temperamental and kept getting stuck on any commands I'd enter. After a bunch of troubleshooting, the final screenshot looks like this
+Configuring Log01 is identical as Web01, except my Log01 was significantly more temperamental. My syslog logs being sent to Log01 were stuck in a loop and ate up my storage space. Even after clearing up my storage space, Log01 kept getting stuck on any commands I'd enter. After a bunch of troubleshooting, everything works properly, and the final screenshot looks like this:
 
 ![image](https://user-images.githubusercontent.com/71364527/214098005-c4d89931-0716-4c31-bf17-274bf0498e11.png)
 
