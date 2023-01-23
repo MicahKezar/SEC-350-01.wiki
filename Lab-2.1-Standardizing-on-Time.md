@@ -4,6 +4,8 @@
 
 First, we can check how the time is before we make the change with ```logger -t test whattimeisit``` and ```sudo cat /var/log/syslog | grep whattimeisit``` The time for my computer is set to EST, but we have no other information. 
 
+![image](https://user-images.githubusercontent.com/71364527/214089671-d5a7896d-3cee-47c2-aa91-71d1386192f4.png)
+
 Getting more information is really simple to do. The first thing we need to do is vim/nano in to /etc/rsyslog.conf and comment out the line that says 
 
 ![image](https://user-images.githubusercontent.com/71364527/214088400-9fa7382e-d6a6-4911-b35b-f56fae96ece6.png)
