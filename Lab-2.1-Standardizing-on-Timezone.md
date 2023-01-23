@@ -1,4 +1,4 @@
-# Lab 2.1 Standardizing on Time
+# Lab 2.1 Standardizing on Timezone
 
 ## Increasing Fidelity for Time on RW01
 
