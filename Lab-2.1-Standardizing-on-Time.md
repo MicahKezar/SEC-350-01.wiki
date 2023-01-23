@@ -25,7 +25,7 @@ Once you restart the service and rerun your logger and cat commands, you should 
 ![image](https://user-images.githubusercontent.com/71364527/214091916-8d8bb68f-1f26-4bf8-ae45-468508e810a2.png)
 
 
-## Configuring Log01
+## Log01 Issues
 
 Configuring Log01 is identical as Web01, except my Log01 was significantly more temperamental and kept getting stuck on any commands I'd enter. After a bunch of troubleshooting, the final screenshot looks like this
 
