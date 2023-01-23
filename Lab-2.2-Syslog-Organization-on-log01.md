@@ -30,3 +30,5 @@ save
 ```
 
 I excluded ```set service dns forwarding system``` from the DNS forwarding commands, because this was already ran in the previous lab. However, if this is your first time setting up DNS Forwarding, you will need to include this.
+
+Now we should be able to ping both 8.8.8.8, and google.com
