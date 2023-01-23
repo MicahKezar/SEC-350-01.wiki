@@ -2,7 +2,7 @@
 
 ## Increasing Fidelity for Time on RW01
 
-First, we can check how the time is before we make the change with ```logger -t test whattimeisit``` and ```sudo cat /var/log/syslog | grep whattimeisit``` The time for my computer is set to EST, but we have no other information. 
+First, we should check how the time normally is is before we make our change. The commands ```logger -t test whattimeisit``` and ```sudo cat /var/log/syslog | grep whattimeisit``` will do that. The time for my computer is set to EST, but we have no other information. 
 
 ![image](https://user-images.githubusercontent.com/71364527/214089671-d5a7896d-3cee-47c2-aa91-71d1386192f4.png)
 
