@@ -17,3 +17,10 @@
 
 ### Set DNS 
 ```set system name-server [IP]```
+
+# Windows PowerShell
+
+### Create New User
+```New-LocalUser -Name "Name"```
+### Make A User Administrator
+```Add-LocalGroupMember -Group "Administrators" -Member "Name"```
