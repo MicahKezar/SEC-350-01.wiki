@@ -1,6 +1,4 @@
-# Useful Commands
-
-## VyOS
+# VyOS
 
 ### Changing your password
 ```set system login user [username] authentication plaintext-password [password]```
