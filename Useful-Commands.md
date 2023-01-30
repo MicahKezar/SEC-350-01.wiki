@@ -16,3 +16,6 @@
 
 ### Set Gateway
 ```set protocols status route 0.0.0.0/0 next-hop [IP]```
+
+### Set DNS 
+```set system name-server [IP]```
