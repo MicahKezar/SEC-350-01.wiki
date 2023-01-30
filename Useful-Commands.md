@@ -13,3 +13,6 @@
 
 ### Configure interface description
 ```set interfaces [eth#] description [ABC]```
+
+### Set Gateway
+```set protocols status route 0.0.0.0/0 next-hop [IP]```
