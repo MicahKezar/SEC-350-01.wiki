@@ -8,7 +8,19 @@ For a new user, the command is ```New-LocalUser -Name "Name"```
 
 To make a user an Administrator, the command is ```Add-LocalGroupMember -Group "Administrators" -Member "Name"```
 
+## Configuring RIP on FW01 and FW-MGMT
 
+This is very easy to do. First we need to set the RIP interface, and then the route to the specific network. For FW01, this would be:
+```
+set protocols rip interface eth2
+set protocols rip network 172.16.50.0/29
+```
+
+For FW-MGMT, this can be done with:
+```
+set protocols rip interface eth0
+set protocols rip network '172.16.200.2/28'
+```
 
 
 ## FW-01 Configuration Export
