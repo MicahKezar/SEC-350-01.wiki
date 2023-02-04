@@ -46,7 +46,7 @@ set system name-server '10.0.17.2'
 set system syslog host 172.16.50.5 facility authpriv
 ```
 
-## FW-MGMT Configurations
+## FW-MGMT Configuration Export
 ```
 set interfaces ethernet eth0 address '172.16.150.3/24'
 set interfaces ethernet eth0 description 'SEC350-LAN'
