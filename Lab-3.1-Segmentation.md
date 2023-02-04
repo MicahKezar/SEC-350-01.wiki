@@ -11,7 +11,7 @@ To make a user an Administrator, the command is ```Add-LocalGroupMember -Group "
 
 
 
-## VyOS Configuration Export
+## FW-01 Configuration Export
 
 ```
 set interfaces ethernet eth0 address '10.0.17.121/24'
