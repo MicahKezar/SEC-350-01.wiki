@@ -6,3 +6,5 @@ Welcome to the SEC-350-01 wiki!
 * [[Lab 3.1 Segmentation]]
 
 * [[Useful Commands]]
+
+* [[Wazuh Installation Guide]]
