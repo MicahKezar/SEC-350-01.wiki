@@ -14,3 +14,7 @@ To install an agent for Wazuh, head over to the Agent tab on the newly created W
 Next, we can run `systemctl daemon-reload`, `systemctl enable wazuh-agent`, and `systemctl start wazuh-agent`. 
 
 ![image](https://user-images.githubusercontent.com/71364527/216797142-efec9d19-1c0e-44dd-9b68-0a4126d7127a.png)
+
+If everything works as it should, then you'll notice your agent will populate on the agents panel in Wazuh.
+
+![image](https://user-images.githubusercontent.com/71364527/216797182-7aeeace9-7bec-487d-9afb-bd87c0b48c32.png)
