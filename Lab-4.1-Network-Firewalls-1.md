@@ -89,5 +89,17 @@ Here are my configurations for WAN and LAN
 ## WAN-to-LAN
 <img src="https://user-images.githubusercontent.com/71364527/217092375-a5c4733b-0620-4b3f-a59f-470058451877.png" width="500">
 
+# Policy Zones
+
+## LAN
+<img src="https://user-images.githubusercontent.com/71364527/217093347-2229d922-7352-45c6-affe-1449cf4b6ddc.png" width="500">
+
+## WAN
+<img src="https://user-images.githubusercontent.com/71364527/217093450-19e14aaf-7697-4a93-9484-74898b964f24.png" width="500">
+
+## DMZ
+<img src="https://user-images.githubusercontent.com/71364527/217093517-eb50c984-7320-46b3-8851-8255fe669a7a.png" width="500">
+
+
 
 
