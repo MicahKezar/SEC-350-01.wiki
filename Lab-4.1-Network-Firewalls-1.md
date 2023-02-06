@@ -78,6 +78,8 @@ Once that is all done, when you try to access the website on rw01, you should se
 <img src="https://user-images.githubusercontent.com/71364527/217092015-a950697f-718f-4fb9-9d2b-8a6d9ebfcd02.png" width="500">
 
 
+## LAN-to-WAN configurations
+<img src="https://user-images.githubusercontent.com/71364527/217092184-49fcb41f-2ba0-4899-be4a-40b5cc2f85ec.png" width="500">
 
 
 
