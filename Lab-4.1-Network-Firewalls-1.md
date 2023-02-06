@@ -43,3 +43,26 @@ Once this is done, your ping between rw01 and web01 should fail. If we monitor t
 
 <img src="https://user-images.githubusercontent.com/71364527/217024060-1865601d-d3b8-4457-aaec-ba0a606ce2b2.png" width="500">
 
+## Allow HTTP Traffic
+
+To allow HTTP traffic, we need to create a new rule for our WAN-to-DMZ firewall. We can do this with the following commands:
+```
+set firewall name WAN-to-DMZ rule 10 action accept
+set firewall name WAN-to-DMZ rule 10 description "Allow HTTP from WAN to DMZ"
+set firewall name WAN-to-DMZ rule 10 destination address 172.16.50.3
+set firewall name WAN-to-DMZ rule 10 destination port 80
+set firewall name WAN-to-DMZ rule 10 protocol tcp
+```
+
+Your ping will still fail, and that's because we still have to allow outbound traffic on the other firewall. 
+
+## Allow Outbound Traffic
+
+To allow outbound traffic, we need to create another rule for our DMZ-to-WAN firewall. This rule will be much more simple than the last. 
+```
+set firewall name DMZ-to-WAN rule 1 action accept
+set firewall name DMZ-to-WAN rule 1 state established enable
+```
+
+
+
