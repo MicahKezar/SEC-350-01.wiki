@@ -71,7 +71,7 @@ Once that is all done, when you try to access the website on rw01, you should se
 <img src="https://user-images.githubusercontent.com/71364527/217030482-1e6d93d4-3031-4b0e-99a7-f61f861362f7.png" width="500">
 
 # Point-to-Point LAN and DMZ configurations
-Here is my full configurations for everything related to LAN & DMZ
+Here is my full configurations for everything related to LAN & DMZ. These configurations utilize a majority of the commands used above.
 
 ## LAN-to-DMZ
 <img src="https://user-images.githubusercontent.com/71364527/217091824-3a577d7d-ac5f-4b87-8ee8-bf8cf4b03e46.png" width="500">
