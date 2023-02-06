@@ -1,4 +1,4 @@
-## Prerequisites
+# Prerequisites
 
 ### rw01 can ping web01
 ![image](https://user-images.githubusercontent.com/71364527/217012746-88ef4737-7451-4d01-9e98-2ed201fc1d51.png)
