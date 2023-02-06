@@ -90,7 +90,7 @@ Here are my configurations for WAN and LAN
 <img src="https://user-images.githubusercontent.com/71364527/217092375-a5c4733b-0620-4b3f-a59f-470058451877.png" width="500">
 
 # Policy Zones
-
+Policy Zones is how we segment which interface gets pointed to which firewall. We have 3 Zones: LAN, WAN, and DMZ.
 ## LAN
 <img src="https://user-images.githubusercontent.com/71364527/217093347-2229d922-7352-45c6-affe-1449cf4b6ddc.png" width="500">
 
