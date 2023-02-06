@@ -74,6 +74,11 @@ Once that is all done, when you try to access the website on rw01, you should se
 <img src="https://user-images.githubusercontent.com/71364527/217091824-3a577d7d-ac5f-4b87-8ee8-bf8cf4b03e46.png" width="500">
 <img src="https://user-images.githubusercontent.com/71364527/217091886-bec0a417-69d0-4f27-b71b-ec6966acd96b.png" width="500">
 
+## DMZ-to-LAN configurations
+<img src="https://user-images.githubusercontent.com/71364527/217092015-a950697f-718f-4fb9-9d2b-8a6d9ebfcd02.png" width="500">
+
+
+
 
 
 
