@@ -67,6 +67,7 @@ set firewall name DMZ-to-WAN rule 1 state established enable
 Now your ping should work. Make sure to delete the _welcome.conf_ file from _/etc/httpd/conf.d/_, and create an _index.html_ file with a basic header in _/var/www/html/_
 
 Once that is all done, when you try to access the website on rw01, you should see something like this:
+
 <img src="https://user-images.githubusercontent.com/71364527/217030482-1e6d93d4-3031-4b0e-99a7-f61f861362f7.png" width="500">
 
 
