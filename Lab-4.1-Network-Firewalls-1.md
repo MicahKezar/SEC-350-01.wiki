@@ -4,7 +4,7 @@
 ![image](https://user-images.githubusercontent.com/71364527/217012746-88ef4737-7451-4d01-9e98-2ed201fc1d51.png)
 
 ### wks01 can browse web01
-![](https://user-images.githubusercontent.com/71364527/217012884-de290a09-1d10-47a1-a21d-618ead07e68f.png =250x250)
+![image](https://user-images.githubusercontent.com/71364527/217012884-de290a09-1d10-47a1-a21d-618ead07e68f.png)
 
 
 ### wks01 can browse wazuh
