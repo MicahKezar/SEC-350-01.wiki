@@ -8,8 +8,7 @@
 
 
 ### wks01 can browse wazuh
-![image](https://user-images.githubusercontent.com/71364527/217014438-f5586a22-c086-4f6b-b329-a26e7e2d456e.png)
-
+<img src="https://user-images.githubusercontent.com/71364527/217014438-f5586a22-c086-4f6b-b329-a26e7e2d456e.png" width="450">
 
 ### web01 can ping wazuh
-![image](https://user-images.githubusercontent.com/71364527/217014645-3b1d16f7-e29a-4aa7-845e-ef98e56ad23d.png)
+<img src="https://user-images.githubusercontent.com/71364527/217014645-3b1d16f7-e29a-4aa7-845e-ef98e56ad23d.png" width="450">
