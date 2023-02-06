@@ -23,3 +23,19 @@ set zone-policy zone DMZ interface eth1
 set zone-policy zone LAN interface eth2
 ```
 
+## Creating Firewalls for WAN-to-DMZ and DMZ-to-WAN
+
+Next we need to actually create our firewalls for these zones, and disallow all traffic that isn't defined. To create the firewalls, we can run:
+```
+set firewall name WAN-to-DMZ default-action drop
+set firewall name DMZ-to-WAN default-action drop
+set firewall name WAN-to-DMZ enable-default-log 
+set firewall name DMZ-to-WAN enable-default-log
+```
+
+To assign these firewalls to zones, we can run:
+```
+set zone-policy zone WAN from DMZ firewall name DMZ-to-WAN 
+set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ 
+```
+
