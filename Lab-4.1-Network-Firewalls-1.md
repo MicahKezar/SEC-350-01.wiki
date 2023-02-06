@@ -40,5 +40,6 @@ set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ
 ```
 
 Once this is done, your ping between rw01 and web01 should fail. If we monitor the fw01 logs, we can see this failure documented.
-<img src="https://user-images.githubusercontent.com/71364527/217024060-1865601d-d3b8-4457-aaec-ba0a606ce2b2.png" width="450">
+
+<img src="https://user-images.githubusercontent.com/71364527/217024060-1865601d-d3b8-4457-aaec-ba0a606ce2b2.png" width="500">
 
