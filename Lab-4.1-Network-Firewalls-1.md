@@ -15,7 +15,7 @@
 
 # Configuring fw01
 
-We need to create and link our firewall zones to interfaces. To do this, we run the ```set zone-policy zone [zone name] interface [interface]``` command. The commands in specific I ran were:
+We need to create and link our firewall zones to interfaces. To do this, we run the ```set zone-policy zone``` command. The commands in specific I ran were:
 ```
 set zone-policy zone WAN interface eth0
 set zone-policy zone DMZ interface eth1
