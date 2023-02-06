@@ -111,6 +111,10 @@ Policy Zones is how we segment which interface gets pointed to which firewall. W
 ## DMZ
 <img src="https://user-images.githubusercontent.com/71364527/217093517-eb50c984-7320-46b3-8851-8255fe669a7a.png" width="500">
 
+## MGMT
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/71364527/217112007-bec983a6-9eef-4550-b094-2d9b8030a3fc.png">
+
+
 
 
 
