@@ -89,6 +89,13 @@ Here are my configurations for WAN and LAN
 ## WAN-to-LAN
 <img src="https://user-images.githubusercontent.com/71364527/217092375-a5c4733b-0620-4b3f-a59f-470058451877.png" width="500">
 
+# Point-to-Point LAN and MGMT configurations
+Here are my full configurations done on fw-mgmt
+
+## LAN-to-MGMT
+<img width="438" alt="image" src="https://user-images.githubusercontent.com/71364527/217111637-8d2f4d2a-92e4-4903-8e7c-8b399b4ac05f.png">
+
+
 # Policy Zones
 Policy Zones is how we segment which interface gets pointed to which firewall. We have 3 Zones: LAN, WAN, and DMZ.
 ## LAN
