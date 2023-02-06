@@ -12,3 +12,12 @@
 
 ### web01 can ping wazuh
 <img src="https://user-images.githubusercontent.com/71364527/217014645-3b1d16f7-e29a-4aa7-845e-ef98e56ad23d.png" width="450">
+
+# Configuring fw01
+
+We need to create and link our firewall zones to interfaces. To do this, we run the ```set zone-policy zone [zone name] interface [interface]``` command. The commands in specific I ran were:
+```
+set zone-policy zone WAN interface eth0
+set zone-policy zone DMZ interface eth1
+set zone-policy zone LAN interface eth2
+```
