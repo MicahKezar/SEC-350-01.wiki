@@ -18,10 +18,11 @@
 ### Set DNS 
 ```set system name-server [IP]```
 
-## Enable / Disable Firewall Rules
-```set firewall name [FirewallName] rule [#] enable```
-
+## Disable Firewall Rules
 ```set firewall name [FirewallName] rule [#] disable```
+
+## Re-enable a disabled Firewall Rule
+```delete firewall name [FirewallName] rule [#] disable```
 
 ## Enabling Firewall Rules within certain timeframes
 ```
