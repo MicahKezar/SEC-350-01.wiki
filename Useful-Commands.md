@@ -18,6 +18,16 @@
 ### Set DNS 
 ```set system name-server [IP]```
 
+## Enable / Disable Firewall Rules
+```set firewall name [FirewallName] rule [#] enable```
+```set firewall name [FirewallName] rule [#] disable```
+
+## Enabling Firewall Rules within certain timeframes
+```
+set firewall name [FirewallName] rule [#] time starttime [Time in UTC. Example: 19:20:00]
+set firewall name [FirewallName] rule [#] time stoptime [Time in UTC. Example: 19:30:00]
+```
+
 # Windows PowerShell
 
 ### Create New User
