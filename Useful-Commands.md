@@ -20,6 +20,7 @@
 
 ## Enable / Disable Firewall Rules
 ```set firewall name [FirewallName] rule [#] enable```
+
 ```set firewall name [FirewallName] rule [#] disable```
 
 ## Enabling Firewall Rules within certain timeframes
