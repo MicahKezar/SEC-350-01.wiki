@@ -21,7 +21,13 @@ Later on in the lab, we had to make a port forwarding rule for all SSH traffic t
 
 ## Firewall Rules
 We had to create a firewall rule on LAN-TO-DMZ to allow mgmt01 to SSH into any server on the DMZ. 
+
+### LAN-to-DMZ
 <img width="335" alt="image" src="https://user-images.githubusercontent.com/71364527/220996197-2ffee5ed-f48d-415e-8f91-9f7df49d766a.png">
+
+### WAN-to-DMZ
+<img width="297" alt="image" src="https://user-images.githubusercontent.com/71364527/220996388-72b7be1f-ad46-4f1b-a94b-336a8709234b.png">
+
 
 # Agent Installation on Jump
 
