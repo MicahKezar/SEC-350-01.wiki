@@ -3,7 +3,21 @@ These are all of the Port Forwarding and Firewall Adjustments I made.
 
 ## Deleting Static Routes
 To delete a static route, I ran the command 
-`sudo ip route del 172.16.50.0/29`
+```sudo ip route del 172.16.50.0/29```
+
+## Port Forwarding
+To port forward, we need to create a new nat destination rule. This first rule we create will send any port 80 traffic the firewall gets forwarded to web01 on port 80. This can be done with these commands:
+```
+set nat destination rule 10
+set nat destination rule 10 description HTTP->WEB01
+set nat destination rule 10 destination port 80
+set nat destination rule 10 inbound-interface eth0
+set nat destination rule 10 protocol tcp
+set nat destination rule 10 translation address 172.16.50.3
+set nat destination rule 10 translation port 80
+```
+
+Later on in the lab, we had to make a port forwarding rule for all SSH traffic to be forwarded to Jump01. We created an almost identical rule to the one above, but replaced the destination port with 22, and the translation address with 172.16.50.4 and the port with 22.
 
 # Agent Installation on Jump
 
