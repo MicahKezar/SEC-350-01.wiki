@@ -1,4 +1,4 @@
-## Agent Installation on Jump
+# Agent Installation on Jump
 
 To install the Wazuh agent on Jump, we need to first go to our Wazuh webpage. On the bottom of the Agents page, there is a button that says "Deploy new agent." While in there, we must make sure to plug in these settings to have Wazuh properly working on Jump.
 ```
