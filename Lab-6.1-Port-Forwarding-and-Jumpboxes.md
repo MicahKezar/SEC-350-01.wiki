@@ -67,3 +67,6 @@ sudo systemctl start wazuh-agent
 ```
 
 Now that this is all done, Jump01 should show up on your Wazuh webpage. 
+
+# Reflection
+The part that gave me the most issues was getting the public keypair working on the jump user. Specifically making sure I changed the permissions of the authorized_keys file on the jump user. I eventually had to scrap what I did, delete the other keypairs, and generate a new pair and put in on Jump. Starting from scratch again and doing the steps a second time helped me closely manage I was doing everything right.
