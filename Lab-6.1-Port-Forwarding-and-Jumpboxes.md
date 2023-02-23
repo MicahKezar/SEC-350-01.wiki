@@ -17,7 +17,11 @@ set nat destination rule 10 translation address 172.16.50.3
 set nat destination rule 10 translation port 80
 ```
 
-Later on in the lab, we had to make a port forwarding rule for all SSH traffic to be forwarded to Jump01. We created an almost identical rule to the one above, but replaced the destination port with 22, and the translation address with 172.16.50.4 and the port with 22.
+Later on in the lab, we had to make a port forwarding rule for all SSH traffic to be forwarded to Jump01. We created an almost identical rule to the one above, but replaced the destination port with 22, and the translation address with 172.16.50.4 and the translation port with 22.
+
+## Firewall Rules
+We had to create a firewall rule on LAN-TO-DMZ to allow mgmt01 to SSH into any server on the DMZ. 
+<img width="335" alt="image" src="https://user-images.githubusercontent.com/71364527/220996197-2ffee5ed-f48d-415e-8f91-9f7df49d766a.png">
 
 # Agent Installation on Jump
 
