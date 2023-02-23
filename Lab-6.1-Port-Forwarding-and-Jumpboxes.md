@@ -28,6 +28,8 @@ We had to create a firewall rule on LAN-TO-DMZ to allow mgmt01 to SSH into any s
 ### WAN-to-DMZ
 <img width="297" alt="image" src="https://user-images.githubusercontent.com/71364527/220996388-72b7be1f-ad46-4f1b-a94b-336a8709234b.png">
 
+# Creation of Passwordless user on Jump01
+To create a passwordless user, we must first create a generic user. We can remove the password later. I ran ```adduser micah-jump``` and went through all the steps. After, I ran ```pwd -d micah-jump``` to remove the password.
 
 # Agent Installation on Jump
 
