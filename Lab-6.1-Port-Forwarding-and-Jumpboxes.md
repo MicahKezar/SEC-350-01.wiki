@@ -2,7 +2,8 @@
 These are all of the Port Forwarding and Firewall Adjustments I made.
 
 ## Deleting Static Routes
-To delete a static route, I ran the command `sudo ip route del 172.16.50.0/29`
+To delete a static route, I ran the command 
+`sudo ip route del 172.16.50.0/29`
 
 # Agent Installation on Jump
 
