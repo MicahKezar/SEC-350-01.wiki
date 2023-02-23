@@ -11,6 +11,9 @@ For step 5, these commands are meant to be ran on Jump01, not MGMT01. Because Ju
 
 ### On MGMT01
 ```
+# Optional, but might be required
+sudo apt install curl
+
 curl -so wazuh-agent-4.3.10.deb https://packages.wazuh.com/4.x/apt/pool/main/w/wazuh-agent/wazuh-agent_4.3.10-1_amd64.deb
 
 scp wazuh-agent-4.3.10.deb micah@172.16.50.4:
