@@ -26,3 +26,4 @@ sudo systemctl enable wazuh-agent
 sudo systemctl start wazuh-agent
 ```
 
+Now that this is all done, Jump01 should show up on your Wazuh webpage. 
