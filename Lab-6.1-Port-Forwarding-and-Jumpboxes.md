@@ -35,6 +35,8 @@ To create a passwordless user, we must first create a generic user. We can remov
 Now that we have our passwordless user, we can create our RSA keypair on rw01. Name the keypair something different than default. The command is ```ssh-keygen```
 
 Now we need to move the public key over to our Jump passwordless user. I used scp to move it over to a basic user, then ran root to copy over the public key from the basic user to the jump user. Put it in .ssh/authorized_keys. If it doesn't exist, create it and make sure the file permissions are set for your jump user. (chmod and chown).
+<img width="572" alt="image" src="https://user-images.githubusercontent.com/71364527/220998793-4bcb8f11-91d1-4c61-a332-4f32028a8831.png">
+
 
 # Agent Installation on Jump
 
