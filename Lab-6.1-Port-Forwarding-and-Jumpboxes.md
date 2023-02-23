@@ -31,6 +31,11 @@ We had to create a firewall rule on LAN-TO-DMZ to allow mgmt01 to SSH into any s
 # Creation of Passwordless user on Jump01
 To create a passwordless user, we must first create a generic user. We can remove the password later. I ran ```adduser micah-jump``` and went through all the steps. After, I ran ```pwd -d micah-jump``` to remove the password.
 
+# Key Based SSH to Jump01
+Now that we have our passwordless user, we can create our RSA keypair on rw01. Name the keypair something different than default. The command is ```ssh-keygen```
+
+Now we need to move the public key over to our Jump passwordless user. I used scp to move it over to a basic user, then ran root to copy over the public key from the basic user to the jump user. Put it in .ssh/authorized_keys. If it doesn't exist, create it and make sure the file permissions are set for your jump user. (chmod and chown).
+
 # Agent Installation on Jump
 
 To install the Wazuh agent on Jump, we need to first go to our Wazuh webpage. On the bottom of the Agents page, there is a button that says "Deploy new agent." While in there, we must make sure to plug in these settings to have Wazuh properly working on Jump.
