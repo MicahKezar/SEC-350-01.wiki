@@ -21,7 +21,9 @@ After this is done, we can curl the OsQuery RPM GPG Key.
 
 Add the OsQuery repo:
 ```sudo yum-config-manager --add-repo https://pkg.osquery.io/rpm/osquery-s3-rpm.repo```
+
 Enable the OsQuery repo:
 ```sudo yum-config-manager --enable osquery-s3-rpm-repo```
+
 Install OsQuery service:
 ```sudo yum install osquery```
