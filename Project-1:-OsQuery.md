@@ -18,7 +18,7 @@ This will allow us to run yum-config-manager, which is required in the next few 
 
 After this is done, we can:
 
-Curl the OsQuery RPM GPG Key. 
+Curl the OsQuery Key. 
 ```curl -L https://pkg.osquery.io/rpm/GPG | sudo tee /etc/pki/rpm-gpg/RPM-GPG-KEY-osquery```
 
 Add the OsQuery repo:
