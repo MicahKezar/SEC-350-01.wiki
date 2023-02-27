@@ -6,6 +6,7 @@ Welcome to the SEC-350-01 wiki!
 * [[Lab 3.1 Segmentation]]
 * [[Lab 4.1 Network Firewalls 1]]
 * [[Lab 6.1 Port Forwarding and Jumpboxes]]
+* [[Project 1: OsQuery]]
 * [[Assessment 1 Prep Documentation]]
 * [[Useful Commands]]
 
