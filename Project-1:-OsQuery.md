@@ -130,3 +130,7 @@ Once you've added the configuration for the agent, reset Wazuh on the host. This
 
 ```systemctl restart wazuh-agent.service```
 
+# Conclusion and Thoughts
+As we begin to wrap up, I believe now would be a perfect time to talk about my thoughts on OsQuery. Overall, I love OsQuery and think it is a very beneficial tool. The initial installation process (excluding Wazuh configuration) was very straightforward and was very easy to use. 
+However, once we began to integrate OsQuery with Wazuh is when I difficulties. The documentation Wazuh provides is basically wrong. The documentation links to the [osquery configuration reference](https://documentation.wazuh.com/current/user-manual/reference/ossec-conf/wodle-osquery.html) in a note, but doesn't touch on the significance of it whatsoever. Within this configuration reference is where we learn about the **run_daemon** and **disabled** settings in the config. If they aren't included, there will be conflicting errors with the OsQuery Agent and the Wazuh integration of OsQuery. 
+
