@@ -30,7 +30,7 @@ Enable the OsQuery repo:
 Install OsQuery service:
 ```sudo yum install osquery```
 
-**========NOTICE========**
+### **========NOTICE========**
 
 If you plan on using OsQuery to work with Wazuh, DO NOT start the osqueryd service! You will end up stuck in a PID error, as both Wazuh and your Systemctl will be fighting to enable OsQuery.
 
@@ -112,4 +112,10 @@ Log into the Wazuh webpage and navigate to Settings > Modules. Scroll down to Th
     }
 }
 ```
-**========NOTICE========**
+
+### **========NOTICE========**
+It is very important to make sure run_daemon is set to yes, and disabled is set to no. 
+From Wazuh: 
+run_daemon: "Makes the module run osqueryd as a subprocess or lets the module monitor the results log without running Osquery."
+disabled: "Disable the osquery wodle."
+
