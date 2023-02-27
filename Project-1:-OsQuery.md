@@ -7,3 +7,21 @@ Here is a very basic example of an OsQuery command running manually on a worksta
 ``` select cpu_type, cpu_brand, hardware_vendor, hardware_model from system_info; ```
 ![image](https://user-images.githubusercontent.com/71364527/221616627-53a41302-529b-4857-8dc8-2c729a76b4e3.png)
 As you can see, we are provided the data requested in a very clear table format. This is super good for searching for specific hardware and software examinations. 
+
+# Installing OsQuery
+Installing OsQuery on a computer is a very simple process. Once it's installed, it begins to work immediately. Configuring OsQuery to work with Wazuh will be documented later on. 
+
+## Rocky Linux
+Before we install OsQuery on Rocky, let's first check to make sure yum-utils is installed. This was a very minor mishap I ran into, but might affect some devices. 
+```yum install yum-utils```
+This will allow us to run yum-config-manager, which is required in the next few commands.
+
+After this is done, we can curl the OsQuery RPM GPG Key. 
+```curl -L https://pkg.osquery.io/rpm/GPG | sudo tee /etc/pki/rpm-gpg/RPM-GPG-KEY-osquery```
+
+Add the OsQuery repo:
+```sudo yum-config-manager --add-repo https://pkg.osquery.io/rpm/osquery-s3-rpm.repo```
+Enable the OsQuery repo:
+```sudo yum-config-manager --enable osquery-s3-rpm-repo```
+Install OsQuery service:
+```sudo yum install osquery```
