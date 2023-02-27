@@ -139,3 +139,4 @@ Besides the poorly written documentation, Wazuh does a very good job implementin
 
 Would I use OsQuery again? Absolutely. I'm actually thinking about installing it on my Linux devices from here on out to gather information and run my own security scans. ***cough*** `SELECT * FROM processes WHERE on_disk = 0;` ***cough***. This is an awesome command to check for processes running on your computer without associated binaries (deleted executables). 
 
+Do I wish Wazuh had more detailed documentation? Also yes. If they had a clearer step-by-step approach to their documentation instead of embedding important information in separate articles just to reference them in notes, it would've taken me significantly less time to develop a solution for getting this to work. 
