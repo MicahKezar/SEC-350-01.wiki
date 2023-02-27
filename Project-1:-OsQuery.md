@@ -6,3 +6,4 @@ Here is a very basic example of an OsQuery command running manually on a worksta
 
 ``` select cpu_type, cpu_brand, hardware_vendor, hardware_model from system_info; ```
 ![image](https://user-images.githubusercontent.com/71364527/221616627-53a41302-529b-4857-8dc8-2c729a76b4e3.png)
+As you can see, we are provided the data requested in a very clear table format. This is super good for searching for specific hardware and software examinations. 
