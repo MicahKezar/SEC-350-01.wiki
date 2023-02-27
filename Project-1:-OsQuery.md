@@ -36,7 +36,7 @@ If you plan on using OsQuery to work with Wazuh, DO NOT start the osqueryd servi
 
 # Configure OsQuery with Wazuh
 ## Create a configuration file for OsQuery
-Now that OsQuery is installed, create the file ```/etc/osquery/osquery.conf```. Inside the .conf file, we can use the custom configuration provided to us by Wazuh.  
+Now that OsQuery is installed, create the file ```/etc/osquery/osquery.conf```. Inside the .conf file, we can use the custom configuration provided to us by Wazuh. What this will do is run system_info, high_load_average, and low_free_memory on the agent every hour.
 
 ```
 {
@@ -121,6 +121,8 @@ From Wazuh:
 **run_daemon:** "Makes the module run osqueryd as a subprocess or lets the module monitor the results log without running Osquery."
 
 **disabled:** "Disable the osquery wodle."
+
+This poorly clarified section of the config documentation was brought to my attention by my classmate Oliver. This was such a tiny setting change that I never 
 
 ## Restart Wazuh service on the Host Device
 
