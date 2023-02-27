@@ -6,6 +6,7 @@ Welcome to the SEC-350-01 wiki!
 * [[Lab 3.1 Segmentation]]
 * [[Lab 4.1 Network Firewalls 1]]
 * [[Lab 6.1 Port Forwarding and Jumpboxes]]
+* [[Assessment 1 Prep Documentation]]
 * [[Useful Commands]]
 
 * [[Wazuh Installation Guide]]
