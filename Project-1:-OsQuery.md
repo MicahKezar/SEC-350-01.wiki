@@ -115,7 +115,10 @@ Log into the Wazuh webpage and navigate to Settings > Modules. Scroll down to Th
 
 ### **========NOTICE========**
 It is very important to make sure run_daemon is set to yes, and disabled is set to no. 
+
 From Wazuh: 
+
 run_daemon: "Makes the module run osqueryd as a subprocess or lets the module monitor the results log without running Osquery."
+
 disabled: "Disable the osquery wodle."
 
