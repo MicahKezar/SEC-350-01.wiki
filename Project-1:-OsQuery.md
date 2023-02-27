@@ -137,5 +137,5 @@ However, once we began to integrate OsQuery with Wazuh is when I difficulties. T
 
 Besides the poorly written documentation, Wazuh does a very good job implementing OsQuery with agent devices. Being able to run periodic scans of your choosing within a configuration file is super nice. It's essentially automating custom scans in a very straightforward and organized way.
 
-Would I use OsQuery again? Absolutely. I'm actually thinking about installing it on my Linux devices from here on out to gather information and run my own security scans. *Cough* `SELECT * FROM processes WHERE on_disk = 0;` *Cough*. This is an awesome command to check for processes running on your computer without associated binaries (deleted executables). 
+Would I use OsQuery again? Absolutely. I'm actually thinking about installing it on my Linux devices from here on out to gather information and run my own security scans. ***cough*** `SELECT * FROM processes WHERE on_disk = 0;` ***cough***. This is an awesome command to check for processes running on your computer without associated binaries (deleted executables). 
 
