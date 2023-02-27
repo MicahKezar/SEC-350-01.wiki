@@ -122,3 +122,9 @@ From Wazuh:
 
 **disabled:** "Disable the osquery wodle."
 
+## Restart Wazuh service on the Host Device
+
+Once you've added the configuration for the agent, reset Wazuh on the host. This is done with
+
+```systemctl restart wazuh-agent.service```
+
