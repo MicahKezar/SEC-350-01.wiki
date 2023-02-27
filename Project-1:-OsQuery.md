@@ -30,6 +30,9 @@ Enable the OsQuery repo:
 Install OsQuery service:
 ```sudo yum install osquery```
 
+**========NOTICE========**
+If you plan on using OsQuery to work with Wazuh, DO NOT start the osqueryd service! You will end up stuck in a PID error, as both Wazuh and your Systemctl will be fighting to enable OsQuery.
+
 # Configure OsQuery with Wazuh
 ## Create a configuration file for OsQuery
 Now that OsQuery is installed, create the file ```/etc/osquery/osquery.conf```. Inside the .conf file, we can use the custom configuration provided to us by Wazuh.  
@@ -69,3 +72,43 @@ Now that OsQuery is installed, create the file ```/etc/osquery/osquery.conf```. 
     }
 }
 ```
+
+## Enabling OsQuery on Wazuh
+Log into the Wazuh webpage and navigate to Settings > Modules. Scroll down to Threat Detection and Response toggle OsQuery on. Next, go to Management > Groups. Edit the linux group agent.conf, and add this:
+
+```
+{
+    "options": {
+        "config_plugin": "filesystem",
+        "logger_plugin": "filesystem",
+        "utc": "true"
+    },
+
+    "schedule": {
+        "system_info": {
+        "query": "SELECT hostname, cpu_brand, physical_memory FROM system_info;",
+        "interval": 3600
+        },
+        "high_load_average": {
+        "query": "SELECT period, average, '70%' AS 'threshold' FROM load_average WHERE period = '15m' AND average > '0.7';",
+        "interval": 900,
+        "description": "Report if load charge is over 70 percent."
+        },
+        "low_free_memory": {
+        "query": "SELECT memory_total, memory_free, CAST(memory_free AS real) / memory_total AS memory_free_perc, '10%' AS threshold FROM memory_info WHERE memory_free_perc < 0.1;",
+        "interval": 1800,
+        "description": "Free RAM is under 10%."
+        }
+    },
+
+    "packs": {
+        "osquery-monitoring": "/opt/osquery/share/osquery/packs/osquery-monitoring.conf",
+        "incident-response": "/opt/osquery/share/osquery/packs/incident-response.conf",
+        "it-compliance": "/opt/osquery/share/osquery/packs/it-compliance.conf",
+        "vuln-management": "/opt/osquery/share/osquery/packs/vuln-management.conf",
+        "hardware-monitoring": "/opt/osquery/share/osquery/packs/hardware-monitoring.conf",
+        "ossec-rootkit": "/opt/osquery/share/osquery/packs/ossec-rootkit.conf"
+    }
+}
+```
+**========NOTICE========**
