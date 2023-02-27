@@ -16,7 +16,9 @@ Before we install OsQuery on Rocky, let's first check to make sure yum-utils is 
 ```yum install yum-utils```
 This will allow us to run yum-config-manager, which is required in the next few commands.
 
-After this is done, we can curl the OsQuery RPM GPG Key. 
+After this is done, we can:
+
+Curl the OsQuery RPM GPG Key. 
 ```curl -L https://pkg.osquery.io/rpm/GPG | sudo tee /etc/pki/rpm-gpg/RPM-GPG-KEY-osquery```
 
 Add the OsQuery repo:
