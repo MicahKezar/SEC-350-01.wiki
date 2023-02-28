@@ -131,7 +131,7 @@ Once you've added the configuration for the agent, reset Wazuh on the host. This
 ```systemctl restart wazuh-agent.service```
 
 # Video Documentation
-<iframe src="https://drive.google.com/file/d/1JM7G_NfRTwe2_m_ESo5rFBYd1FlF_pzT/preview" width="640" height="480" allow="autoplay"></iframe>
+[Video](https://drive.google.com/file/d/1JM7G_NfRTwe2_m_ESo5rFBYd1FlF_pzT/view?usp=sharing)
 
 # Conclusion and Thoughts
 As we begin to wrap up, I believe now would be a perfect time to talk about my thoughts on OsQuery. Overall, I love OsQuery and think it is a very beneficial tool. The initial installation process (excluding Wazuh configuration) was very straightforward and was very easy to use. 
