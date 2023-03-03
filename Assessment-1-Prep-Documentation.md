@@ -82,6 +82,39 @@ set firewall name WAN-to-LAN rule 1 action accept
 set firewall name WAN-to-LAN rule 1 state established enable
 ```
 
+## NAT Destination
+```
+set nat destination rule 10 description "HTTP->WEB01"
+set nat destination rule 10 destination port 80
+set nat destination rule 10 inbound-interface eth0
+set nat destination rule 10 protocol tcp
+set nat destination rule 10 translation address 172.16.50.3
+set nat destination rule 10 translation port 80
+set nat destination rule 20 description "SSH->JUMP"
+set nat destination rule 20 destination port 22
+set nat destination rule 20 inbound-interface eth0
+set nat destination rule 20 protocol tcp
+set nat destination rule 20 translation address 172.16.50.4
+set nat destination rule 20 translation port 22
+```
+
+## NAT Source
+```
+set nat source rule 10 description "NAT from DMZ to WAN"
+set nat source rule 10 outbound-interface eth0
+set nat source rule 10 source address 172.16.50.0/29
+set nat source rule 10 translation address masquerade
+set nat source rule 20 description "NAT from LAN to WAN"
+set nat source rule 20 outbound-interface eth0
+set nat source rule 20 source address 172.16.150.0/24
+set nat source rule 20 translation address masquerade
+set nat source rule 30 description "NAT from MGMT to WAN"
+set nat source rule 30 outbound-interface eth0 
+set nat rule source 30 source address 172.16.200.0/28
+set nat source rule 30 translation address masquerade
+```
+
+
 
 
 # WEB01 Documentation
