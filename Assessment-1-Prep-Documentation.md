@@ -21,7 +21,11 @@ For the assessment, you will be given a 3 zone network to configure that consist
 * WKS1 should use dhcp addressing
 
 # Network Addresses
-![image](https://user-images.githubusercontent.com/71364527/222808813-429e4656-59e5-4be9-8655-91b28443baca.png)
+| fw01,edge01 | 
+| WAN/24 | DMZ/29 | LAN/24 | 
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
 
 # FW01 Documentation
 
