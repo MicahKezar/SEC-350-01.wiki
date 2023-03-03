@@ -14,6 +14,39 @@ set interfaces ethernet eth2 address 172.16.150.2/24
 set interfaces ethernet eth2 description "MICAH-LAN"
 ```
 
+## Zone Policies
+```
+set zone DMZ from LAN firewall name LAN-to-DMZ
+set zone DMZ from WAN firewall name WAN-to-DMZ
+set zone DMZ interface eth1
+set zone LAN from DMZ firewall name DMZ-to-LAN
+set zone LAN from WAN firewall name WAN-to-LAN
+set zone LAN interface eth2
+set zone WAN from DMZ firewall name DMZ-to-WAN
+set zone WAN from LAN firewall name LAN-to-WAN
+set zone WAN interface eth0
+```
+
+## Protocols
+```
+set protocols rip interface eth2
+set protocols rip network 172.16.50.0/29
+
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+```
+
+## Services
+```
+set service dns forwarding allow-from 172.16.50.0/29
+set service dns forwarding allow-from 172.16.150.0/24
+set service dns forwarding allow-from 172.16.200.0/28
+set service dns forwarding listen-address 172.16.50.2
+set service dns forwarding listen address 172.16.150.2
+set service dns forwarding system
+
+set service ssh listen-address 172.16.150.2
+```
+
 ## DMZ-to-LAN
 ```
 set firewall name DMZ-to-LAN
@@ -126,25 +159,7 @@ set nat rule source 30 source address 172.16.200.0/28
 set nat source rule 30 translation address masquerade
 ```
 
-## Protocols
-```
-set protocols rip interface eth2
-set protocols rip network 172.16.50.0/29
 
-set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
-```
-
-## Services
-```
-set service dns forwarding allow-from 172.16.50.0/29
-set service dns forwarding allow-from 172.16.150.0/24
-set service dns forwarding allow-from 172.16.200.0/28
-set service dns forwarding listen-address 172.16.50.2
-set service dns forwarding listen address 172.16.150.2
-set service dns forwarding system
-
-set service ssh listen-address 172.16.150.2
-```
 
 
 # WEB01 Documentation
