@@ -20,6 +20,13 @@ For the assessment, you will be given a 3 zone network to configure that consist
 * dhcp01 should serve a pool of dhcp addresses to the LAN from .100 to .150.
 * WKS1 should use dhcp addressing
 
+# Notes
+Traveler replaces RW01, and is Windows 10 instead of Ubuntu. 
+Edge01 replaces FW01. Both are VyOS. (Add another interface in vCenter to fit WAN, DMZ, LAN).
+Nginx01 replaces Web01 and Apache. Uses Ubuntu instead of CentOS.
+DHCP01 is a new one that is running Ubuntu. 
+
+ 
 # Network Addresses
 | fw01, edge01 (unique IP) | fw01, edge01 | fw01, edge01 | web01, nginx | log01 | jump | rw01, traveler (unique IP) | wks01 | fw-mgmt | fw-mgmt | mgmt01 | wazuh | mgmt02 | ca |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
