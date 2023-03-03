@@ -22,7 +22,7 @@ For the assessment, you will be given a 3 zone network to configure that consist
 
 # Network Addresses
 
-| WAN/24 | DMZ/29 | LAN/24 | 
+| WAN/24 | DMZ/29 |
 | --- | --- |
 | git status | List all new or modified files |
 | git diff | Show file differences that haven't been staged |
