@@ -126,6 +126,13 @@ set nat rule source 30 source address 172.16.200.0/28
 set nat source rule 30 translation address masquerade
 ```
 
+## Protocols
+```
+set protocols rip interface eth2
+set protocols rip network 172.16.50.0/29
+
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+```
 
 
 
