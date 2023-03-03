@@ -20,6 +20,9 @@ For the assessment, you will be given a 3 zone network to configure that consist
 * dhcp01 should serve a pool of dhcp addresses to the LAN from .100 to .150.
 * WKS1 should use dhcp addressing
 
+# Network Addresses
+![image](https://user-images.githubusercontent.com/71364527/222808813-429e4656-59e5-4be9-8655-91b28443baca.png)
+
 # FW01 Documentation
 
 ## Basics
