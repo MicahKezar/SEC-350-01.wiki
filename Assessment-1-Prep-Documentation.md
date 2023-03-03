@@ -2,6 +2,12 @@
 
 # FW01 Documentation
 
+## Basics
+```
+set system host-name 'fw01-micah'
+set system name-server '10.0.17.2'
+```
+
 ## Interfaces
 ```
 set interfaces ethernet eth0 address 10.0.17.121/24
