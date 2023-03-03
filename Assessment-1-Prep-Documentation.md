@@ -21,7 +21,7 @@ For the assessment, you will be given a 3 zone network to configure that consist
 * WKS1 should use dhcp addressing
 
 # Network Addresses
-| | fw01, edge01 | | web01nginx | log01 | jump | rw01traveler | wks01 | fw-mgmt | fw-mgmt | mgmt01 | wazuh | mgmt02 | ca |
+| | fw01, edge01 | | web01, nginx | log01 | jump | rw01, traveler | wks01 | fw-mgmt | fw-mgmt | mgmt01 | wazuh | mgmt02 | ca |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | WAN/24 | DMZ/29 | LAN/24 | DMZ/29 | DMZ/29 | DMZ/29 | WAN/24 | LAN/24 | LAN/24 | MGMT/28 | LAN/24 | MGMT/28 | MGMT/28 | MGMT/28 |
 | 10.0.17.121 | 172.16.50.2 | 172.16.150.2 | 172.16.50.3 | 172.16.50.5 | 172.16.50.4 | 10.0.17.21 | 172.16.150.50 | 172.16.150.3 | 172.16.200.2 | 172.16.150.10 | 172.16.200.10 | 172.16.200.11 | 172.16.200.12 |
