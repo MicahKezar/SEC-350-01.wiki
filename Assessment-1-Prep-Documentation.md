@@ -21,9 +21,13 @@ For the assessment, you will be given a 3 zone network to configure that consist
 * WKS1 should use dhcp addressing
 
 # Notes
+
 Traveler replaces RW01, and is Windows 10 instead of Ubuntu. 
+
 Edge01 replaces FW01. Both are VyOS. (Add another interface in vCenter to fit WAN, DMZ, LAN).
+
 Nginx01 replaces Web01 and Apache. Uses Ubuntu instead of CentOS.
+
 DHCP01 is a new one that is running Ubuntu. 
 
  
