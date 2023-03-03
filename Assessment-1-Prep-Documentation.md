@@ -2,6 +2,7 @@
 
 # FW01 Documentation
 
+## DMZ-to-LAN
 ```
 set firewall name DMZ-to-LAN
 set firewall name DMZ-to-LAN default-action drop
@@ -15,6 +16,7 @@ set firewall name DMZ-to-LAN rule 10 destination port 1514,1515
 set firewall name DMZ-to-LAN rule 10 protocol tcp
 ```
 
+## DMZ-to-WAN
 ```
 set firewall name DMZ-to-WAN
 set firewall name DMZ-to-WAN default-action drop
@@ -25,6 +27,7 @@ set firewall name DMZ-to-WAN rule 999 action accept
 set firewall name DMZ-to-WAN rule 999 source address 172.16.50.3
 ```
 
+## LAN-to-DMZ
 ```
 set firewall name LAN-to-DMZ
 set firewall name LAN-to-DMZ default-action drop
@@ -44,6 +47,7 @@ set firewall name LAN-to-DMZ rule 20 protocol tcp
 set firewall name LAN-to-DMZ rule 20 source address 172.16.150.10
 ```
 
+## LAN-to-WAN
 ```
 set firewall name LAN-to-WAN
 set firewall name LAN-to-WAN default-action drop
@@ -51,6 +55,7 @@ set firewall name LAN-to-WAN enable-default-log
 set firewall name LAN-to-WAN rule 1 action accept
 ```
 
+## WAN-to-DMZ
 ```
 set firewall name WAN-to-DMZ
 set firewall name WAN-to-DMZ default-action drop
@@ -68,6 +73,7 @@ set firewall name WAN-to-DMZ rule 20 destination port 22
 set firewall name WAN-to-DMZ rule 20 protocol tcp
 ```
 
+## WAN-to-LAN
 ```
 set firewall name WAN-to-LAN
 set firewall name WAN-to-LAN default-action drop
