@@ -2,6 +2,18 @@
 
 # FW01 Documentation
 
+## Interfaces
+```
+set interfaces ethernet eth0 address 10.0.17.121/24
+set interfaces ethernet eth0 description "SEC-350-01-WAN"
+
+set interfaces ethernet eth1 address 172.16.50.2/29
+set interfaces ethernet eth1 description "MICAH-DMZ"
+
+set interfaces ethernet eth2 address 172.16.150.2/24
+set interfaces ethernet eth2 description "MICAH-LAN"
+```
+
 ## DMZ-to-LAN
 ```
 set firewall name DMZ-to-LAN
