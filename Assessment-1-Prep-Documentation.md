@@ -206,4 +206,24 @@ set nat source rule 30 translation address masquerade
 
 
 
-# WEB01 Documentation
+# NGINX Setup & Documentation
+
+## Configure Basics
+
+Make sure the Network Adapter is set to SEC350-01-DMZ-micah.kezar
+
+Change the IP: `sudo vim /etc/netplan/00-installer-config.yaml`
+
+<img width="341" alt="image" src="https://user-images.githubusercontent.com/71364527/222918134-c1f880af-6b5c-4063-84e4-6a650d203510.png">
+
+`sudo netplan apply`
+
+Change the hostname: `sudo vim /etc/hosts`
+
+Create User: `adduser micah`
+
+Make User Sudo: `usermod -aG sudo micah`
+
+
+
+
