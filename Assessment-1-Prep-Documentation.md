@@ -124,7 +124,7 @@ set firewall name LAN-to-DMZ enable-default-log
 set firewall name LAN-to-DMZ rule 1 action accept
 set firewall name LAN-to-DMZ rule 1 state established enable
 set firewall name LAN-to-DMZ rule 10 action accept
-set firewall name LAN-to-DMZ rule 10 description "allow from web01"
+set firewall name LAN-to-DMZ rule 10 description "allow from web01 / nginx"
 set firewall name LAN-to-DMZ rule 10 destination address 172.16.50.3
 set firewall name LAN-to-DMZ rule 10 destination port 80
 set firewall name LAN-to-DMZ rule 10 protocol tcp
@@ -216,13 +216,53 @@ Change the IP: `sudo vim /etc/netplan/00-installer-config.yaml`
 
 <img width="341" alt="image" src="https://user-images.githubusercontent.com/71364527/222918134-c1f880af-6b5c-4063-84e4-6a650d203510.png">
 
-`sudo netplan apply`
+Apply Changes: `sudo netplan apply`
 
 Change the hostname: `sudo vim /etc/hosts`
 
 Create User: `adduser micah`
 
 Make User Sudo: `usermod -aG sudo micah`
+
+## Create / Change Firewall Rules
+### DMZ-to-WAN
+
+Add Rule 999: 
+```
+set firewall name DMZ-to-WAN rule 999 action accept
+set firewall name DMZ-to-WAN rule 999 source address 172.16.50.3
+```
+
+### LAN-to-DMZ
+
+(From [LAN-to-DMZ](##LAN-to-DMZ) Allow Port 80:
+```
+set firewall name LAN-to-DMZ rule 10 action accept
+set firewall name LAN-to-DMZ rule 10 description "allow from web01 / nginx"
+set firewall name LAN-to-DMZ rule 10 destination address 172.16.50.3
+set firewall name LAN-to-DMZ rule 10 destination port 80
+set firewall name LAN-to-DMZ rule 10 protocol tcp
+```
+
+## Install NGINX
+
+Update first: `sudo apt update`
+
+Install NGINX: `sudo apt install nginx`
+
+NGINX HTML File Location: `sudo vim /var/www/html/index.nginx-debian.html`
+
+NGINX Config File Location: `sudo vim /etc/nginx/sites-enabled/default`
+
+Enable / Start NGINX:
+```
+sudo systemctl enable nginx
+sudo systemctl start nginx
+```
+
+
+
+
 
 
 
