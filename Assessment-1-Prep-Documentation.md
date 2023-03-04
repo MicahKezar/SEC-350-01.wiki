@@ -224,6 +224,22 @@ Create User: `adduser micah`
 
 Make User Sudo: `usermod -aG sudo micah`
 
+## Install NGINX
+
+Update first: `sudo apt update`
+
+Install NGINX: `sudo apt install nginx`
+
+NGINX HTML File Location: `sudo vim /var/www/html/index.nginx-debian.html`
+
+NGINX Config File Location: `sudo vim /etc/nginx/sites-enabled/default`
+
+Enable / Start NGINX:
+```
+sudo systemctl enable nginx
+sudo systemctl start nginx
+```
+
 ## Create / Change Firewall Rules
 ### DMZ-to-WAN
 
@@ -242,22 +258,6 @@ set firewall name LAN-to-DMZ rule 10 description "allow from web01 / nginx"
 set firewall name LAN-to-DMZ rule 10 destination address 172.16.50.3
 set firewall name LAN-to-DMZ rule 10 destination port 80
 set firewall name LAN-to-DMZ rule 10 protocol tcp
-```
-
-## Install NGINX
-
-Update first: `sudo apt update`
-
-Install NGINX: `sudo apt install nginx`
-
-NGINX HTML File Location: `sudo vim /var/www/html/index.nginx-debian.html`
-
-NGINX Config File Location: `sudo vim /etc/nginx/sites-enabled/default`
-
-Enable / Start NGINX:
-```
-sudo systemctl enable nginx
-sudo systemctl start nginx
 ```
 
 
