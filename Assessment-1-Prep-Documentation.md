@@ -226,6 +226,9 @@ Make User Sudo: `usermod -aG sudo micah`
 
 ## Install NGINX
 
+========Allow Rule 999 before continuing========
+[Rule 999](#DMZ-to-WAN)
+
 Update first: `sudo apt update`
 
 Install NGINX: `sudo apt install nginx`
