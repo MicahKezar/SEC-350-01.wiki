@@ -227,7 +227,7 @@ Make User Sudo: `usermod -aG sudo micah`
 ## Create / Change Firewall Rules
 ### DMZ-to-WAN
 
-(From [DMZ-to-WAN](#DMZ-to-WAN)) Add Rule 999: 
+(From [DMZ-to-WAN](#DMZ-to-WAN) in [FW01 Documentation](#fw01-documentation)) Add Rule 999: 
 ```
 set firewall name DMZ-to-WAN rule 999 action accept
 set firewall name DMZ-to-WAN rule 999 source address 172.16.50.3
@@ -235,7 +235,7 @@ set firewall name DMZ-to-WAN rule 999 source address 172.16.50.3
 
 ### LAN-to-DMZ
 
-(From [LAN-to-DMZ](#LAN-to-DMZ)) Allow Port 80:
+(From [LAN-to-DMZ](#LAN-to-DMZ) in [FW01 Documentation](#fw01-documentation)) Allow Port 80:
 ```
 set firewall name LAN-to-DMZ rule 10 action accept
 set firewall name LAN-to-DMZ rule 10 description "allow from web01 / nginx"
