@@ -242,6 +242,8 @@ sudo systemctl enable nginx
 sudo systemctl start nginx
 ```
 
+Now try to access the NGINX server from mgmt01.
+
 ## Create / Change Firewall Rules
 ### DMZ-to-WAN
 
