@@ -298,6 +298,7 @@ sudo service sshd restart
 In PuTTY, go to SSH -> Auth -> Credentials, and add the Private Key. 
 
 SSH should work now!
+
 <img width="429" alt="image" src="https://user-images.githubusercontent.com/71364527/222973501-dface3e7-f8b6-4442-a060-18c843250e93.png">
 
 
