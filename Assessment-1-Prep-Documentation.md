@@ -264,6 +264,42 @@ set firewall name LAN-to-DMZ rule 10 destination port 80
 set firewall name LAN-to-DMZ rule 10 protocol tcp
 ```
 
+# SSH Keypairs Windows -> Linux
+
+## On Windows
+Download PuTTY / PuTTYgen
+
+SSH normally to verify connectivity
+
+Go to PuTTYgen, and click Generate. Drag your mouse around.
+
+Create a new file on your Desktop. I called mine "Keys".
+
+Export your Public and Private Keys (and make sure to add a passphrase).
+
+## On Linux
+In your Linux Box, run these commands.
+If ~/.ssh doesn't exist already: `sudo mkdir ~/.ssh`
+
+```
+sudo chmod 700 ~/.ssh
+sudo vim ~/.ssh/authorized_keys
+```
+
+Paste the key in from the top of the PuTTYgen window to the authorized_keys file
+
+```
+sudo chown user:user ~/.ssh -R
+sudo chmod 600 ~/.ssh/authorized_keys
+sudo service sshd restart
+```
+
+## Back To Windows
+In PuTTY, go to SSH -> Auth -> Credentials, and add the Private Key. 
+
+SSH should work now!
+<img width="429" alt="image" src="https://user-images.githubusercontent.com/71364527/222973501-dface3e7-f8b6-4442-a060-18c843250e93.png">
+
 
 
 
