@@ -7,6 +7,7 @@ Welcome to the SEC-350-01 wiki!
 * [[Lab 4.1 Network Firewalls 1]]
 * [[Lab 6.1 Port Forwarding and Jumpboxes]]
 * [[Project 1: OsQuery]]
+* [[Project 2: VPN's]]
 * [[Assessment 1 Prep Documentation]]
 * [[Useful Commands]]
 
