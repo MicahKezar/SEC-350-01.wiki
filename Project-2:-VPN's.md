@@ -39,10 +39,12 @@ In order to ensure that Traveller will be able to communicate with Jump properly
 
 ### WAN-to-DMZ
 <img width="440" alt="image" src="https://user-images.githubusercontent.com/71364527/229373858-f08a6aea-003d-4c66-80bb-1cef8a8586c7.png">
+
 Here, we're just allowing the Wireguard port to pass through the firewall to redirect to the Jumpbox IP. 
 
 ### NAT Rule
 <img width="358" alt="image" src="https://user-images.githubusercontent.com/71364527/229373947-dd07158f-2a4a-44eb-a76c-60a10c4fdf99.png">
+
 This is our NAT Destination Rule to allow port 51820 to be redirected to the Jumpbox.
 
 
