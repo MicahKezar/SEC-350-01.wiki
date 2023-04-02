@@ -61,6 +61,7 @@ On Traveller, browse to Wireguard and download it from their website. Once insta
 (Credit to Abijah for giving me the AllowedIP ranges)
 
 
+
 Now that this is all configured, you should be able to (theoretically) connect to the VPN and RDP to MGMT02 (172.16.200.11)
 
 <img width="588" alt="image" src="https://user-images.githubusercontent.com/71364527/229375608-a0c10d8f-f0ff-48bd-9a90-b7ea0ae2855b.png">
