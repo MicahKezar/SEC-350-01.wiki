@@ -30,5 +30,7 @@ Also, make sure the port is allowed through:
 ```
 sudo ufw allow 51820/udp
 sudo ufw allow OpenSSH
+sudo ufw disable
+sudo ufw enable
 ```
 
