@@ -45,6 +45,6 @@ Here, we're just allowing the Wireguard port to pass through the firewall to red
 ### NAT Rule
 <img width="358" alt="image" src="https://user-images.githubusercontent.com/71364527/229373947-dd07158f-2a4a-44eb-a76c-60a10c4fdf99.png">
 
-This is our NAT Destination Rule to allow port 51820/udp to be redirected to the Jumpbox.
+This is our NAT Destination Rule to allow port 51820/udp to be translated to the Jumpbox.
 
 
