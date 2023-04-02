@@ -52,5 +52,9 @@ This is our NAT Destination Rule to allow port 51820/udp to be translated to the
 ```
 sudo systemctl enable wg-quick@wg0.service
 sudo systemctl start wg-quick@wg0.service
-
 ```
+
+## Create Peer
+On Traveller, browse to Wireguard and download it from their website. Once installed, we can create a tunnel with its own config. It's important to make sure the configurations coincide with the configurations we already created for the server. Also, make sure to use the right Keypairs!
+<img width="361" alt="image" src="https://user-images.githubusercontent.com/71364527/229374489-10e0f32a-8935-4e60-9781-856a20d5517c.png">
+ 
