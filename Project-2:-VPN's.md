@@ -26,7 +26,7 @@ Within this newly created config file, we will want to use these configurations:
 
 Essentially the PreUp commands will run before the interface is up, and the PostDown commands will run after the interface is shut off. Within these commands, we define the MGMT02 Address to ensure the peer will be able to access it. We also define our custom range of IP's to be used by the VPN (10.0.20.x), and define who our peer (Traveller) will be.
 
-(Credit to Abijah for helping me with the iptable commands within PreUp and PostDown. My original commands were using PostUp and PreDown to Preroute to the eth0 interface, instead of using DNAT.)
+(Credit to Abijah for helping me with the iptable commands within PreUp and PostDown. My original commands were using PostUp and PreDown to PostRoute to the eth0 interface, instead of using DNAT to MGMT02)
 
 Also, make sure the port is allowed through:
 ```
