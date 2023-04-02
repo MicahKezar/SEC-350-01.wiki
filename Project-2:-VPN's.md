@@ -26,3 +26,9 @@ Within this newly created config file, we will want to use these configurations:
 
 Essentially the PreUp commands will run before the interface is up, and the PostDown commands will run after the interface is shut off. Within these commands, we define the MGMT02 Address to ensure the peer will be able to access it. We also define our custom range of IP's to be used by the VPN (10.0.20.x), and define who our peer (Traveller) will be.
 
+Also, make sure the port is allowed through:
+```
+sudo ufw allow 51820/udp
+sudo ufw allow OpenSSH
+```
+
