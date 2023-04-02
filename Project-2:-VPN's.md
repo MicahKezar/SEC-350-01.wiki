@@ -47,4 +47,10 @@ Here, we're just allowing the Wireguard port to pass through the firewall to red
 
 This is our NAT Destination Rule to allow port 51820/udp to be translated to the Jumpbox.
 
+## Start Wireguard Server
 
+```
+sudo systemctl enable wg-quick@wg0.service
+sudo systemctl start wg-quick@wg0.service
+
+```
