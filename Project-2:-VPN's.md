@@ -23,6 +23,5 @@ sudo vi /etc/wireguard/wg0.conf
 ```
 Within this newly created config file, we will want to use these configurations:
 
-<img width="716" alt="image" src="https://user-images.githubusercontent.com/71364527/229372891-bf62d2a0-2419-47f6-956a-cf43d3fb15c0.png">
 
 
