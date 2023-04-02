@@ -22,6 +22,6 @@ Next, we must create our Wireguard config file. To do so, simply use your editor
 sudo vi /etc/wireguard/wg0.conf
 ```
 Within this newly created config file, we will want to use these configurations:
-
-
+<img width="716" alt="image" src="https://user-images.githubusercontent.com/71364527/229373273-7c20ef71-4c76-421f-9a9c-116575ece2f3.png">
+Essentially the PreUp commands will run before the interface is up, and the PostDown commands will run after the interface is shut off. Within these commands, we define the MGMT02 Address to ensure the peer will be able to access it. We also define our custom range of IP's to be used by the VPN (10.0.20.x), and define who our peer (Traveller) will be.
 
