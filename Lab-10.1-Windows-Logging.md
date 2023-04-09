@@ -25,7 +25,7 @@ Server Ports = LAN-to-MGMT
 Go to System Properties, Computer Name / Domain Changes. There, you can add yourname.local to Member of: Domain. You should get a beautiful message like this:
 ![image](https://user-images.githubusercontent.com/71364527/230800958-46b29b65-c262-457d-af27-e963b8ef1790.png)
 
-## Add WKS01 and MGMT02 to Wazuh
+## Add WKS01 to Wazuh
 In Wazuh, create a new group called "windows". Next, add a new agent. Define the proper settings in the Wizard, and it will give you the Powershell commands to deploy the Wazuh service on Windows. 
 
 ```
@@ -33,3 +33,10 @@ Invoke-WebRequest -Uri https://packages.wazuh.com/4.x/windows/wazuh-agent-4.3.10
 
 NET START WazuhSvc
 ```
+
+## Add MGMT02 to Wazuh
+This is slightly more difficult, as MGMT02 doesn't have internet access. In order to do this, create a new 999 firewall rule on fw-mgmt to give mgmt02 permission to reach the internet. Next, just run the commands above.
+
+**DO NOT** attempt to just rdp into mgmt02 with traveller and move the Wazuh install over. This is just a world of headache and it is not worth it to go down this rabbit hole. 
+
+![image](https://user-images.githubusercontent.com/71364527/230801184-49effcda-cd17-4919-98f2-89b4e8edae82.png)
