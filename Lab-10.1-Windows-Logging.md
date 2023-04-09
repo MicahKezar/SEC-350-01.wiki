@@ -24,3 +24,12 @@ Server Ports = LAN-to-MGMT
 
 Go to System Properties, Computer Name / Domain Changes. There, you can add yourname.local to Member of: Domain. You should get a beautiful message like this:
 ![image](https://user-images.githubusercontent.com/71364527/230800958-46b29b65-c262-457d-af27-e963b8ef1790.png)
+
+## Add WKS01 and MGMT02 to Wazuh
+In Wazuh, create a new group called "windows". Next, add a new agent. Define the proper settings in the Wizard, and it will give you the Powershell commands to deploy the Wazuh service on Windows. 
+
+```
+Invoke-WebRequest -Uri https://packages.wazuh.com/4.x/windows/wazuh-agent-4.3.10-1.msi -OutFile ${env:tmp}\wazuh-agent-4.3.10.msi; msiexec.exe /i ${env:tmp}\wazuh-agent-4.3.10.msi /q WAZUH_MANAGER='172.16.200.10' WAZUH_REGISTRATION_SERVER='172.16.200.10' WAZUH_AGENT_GROUP='windows'
+
+NET START WazuhSvc
+```
