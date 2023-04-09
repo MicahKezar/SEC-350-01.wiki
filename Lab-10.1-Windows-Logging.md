@@ -18,5 +18,7 @@ Server Ports = LAN-to-MGMT
 ![image](https://user-images.githubusercontent.com/71364527/230800894-4afcd219-9a52-47f4-86ed-69218d5e5497.png)
 ![image](https://user-images.githubusercontent.com/71364527/230800903-69cbc4f7-fb58-45c4-a885-4ea962a6feab.png)
 
+## Add WKS01 to Domain
 
-
+Go to System Properties, Computer Name / Domain Changes. There, you can add yourname.local to Member of: Domain. You should get a beautiful message like this:
+![image](https://user-images.githubusercontent.com/71364527/230800958-46b29b65-c262-457d-af27-e963b8ef1790.png)
