@@ -36,6 +36,8 @@ NET START WazuhSvc
 
 ## Add MGMT02 to Wazuh
 This is slightly more difficult, as MGMT02 doesn't have internet access. In order to do this, create a new 999 firewall rule on fw-mgmt to give mgmt02 permission to reach the internet. Next, just run the commands above.
+![image](https://user-images.githubusercontent.com/71364527/230801207-74103cb6-2d93-498e-8744-441026fe3c48.png)
+</br> once you're done installing, don't forget to remove the 999 rule.
 
 **DO NOT** attempt to just rdp into mgmt02 with traveller and move the Wazuh install over. This is just a world of headache and it is not worth it to go down this rabbit hole. 
 
