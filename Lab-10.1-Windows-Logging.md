@@ -5,6 +5,8 @@ First things first, open Server Manager. Click Add Roles and Features. Install A
 
 Now that that's done, you have to configure the ADDS server. In the Deployment Configuration Wizard, Add a new forest. I called mine Micah.local. Create a DSRM password. Skip through the rest of the settings, and finish the install.
 
+## Create Administrative Domain User
+In Active Directory Users and Computers, click the domain name and expand it. Right click users, and create a new user. Once you're done creating it, you can right click the user, click properties, and select Member Of. In there, add Administrators.
 
 ## Firewall settings
 
